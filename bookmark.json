@@ -25,7 +25,7 @@
 			"description": "Node.js官方包管理工具，用于安装、管理项目依赖包，发布npm模块"
 		},
 		"vue": {
-			"url": "https://www.vuejs.org",
+			"url": "https://cn.vuejs.org/",
 			"description": "Vue.js 官网，用于构建用户界面的渐进式JavaScript框架"
 		}
 	},
