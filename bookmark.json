@@ -27,6 +27,10 @@
 		"vue": {
 			"url": "https://cn.vuejs.org/",
 			"description": "Vue.js 官网，用于构建用户界面的渐进式JavaScript框架"
+		},
+		"element-plus": {
+			"url": "https://element-plus.org/zh-CN/guide/quickstart",
+			"description": "面向 Vue3 的组件库，提供表单、弹窗、表格等常用 UI 组件，快速搭建后台管理页面"
 		}
 	},
 	"插件": {
